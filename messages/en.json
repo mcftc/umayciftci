@@ -1,16 +1,99 @@
 {
-  "tagline": "I’m not born yet, but I’m on the way ✨",
-  "hero_title": "Hi, I’m {name}! I’ll arrive on {date} 🍼",
-  "hero_body": "Would you like to get me a tiny gift? Let’s also support HAYTAP for my paw friends 💛",
-  "btn_gift": "Get me a gift",
-  "btn_haytap": "Donate to HAYTAP",
-  "iban_title": "Bank transfer (wire)",
-  "iban_holder": "Account holder",
-  "copy": "Copy",
-  "copied": "IBAN copied",
-  "amount_label": "Amount (₺)",
-  "pay_with_card": "Pay by Card",
-  "legal": "Legal",
-  "lang_tr": "Turkish",
-  "lang_en": "English"
+  "meta": {
+    "name": "Umay's World",
+    "title": "Umay's World: 3D games to play together",
+    "description": "Umay is one year old and shares her toy world with you: 8 narrated games without ads to play with your child, bedtime stories and plenty of surprises."
+  },
+  "play": {
+    "start": "Play",
+    "again": "Again",
+    "together": "Play together",
+    "allGames": "All games",
+    "leave": "Press and hold to leave",
+    "soundOn": "Sound on",
+    "soundOff": "Sound off",
+    "bravo": "Bravo!",
+    "record": "New record!",
+    "best": "Best on this device: {best}"
+  },
+  "band": {
+    "bow": "End the concert",
+    "keys": "Coloured keys"
+  },
+  "bubbles": {
+    "mode": "Kind of game",
+    "free": "Free play",
+    "colours": "Colours",
+    "numbers": "Numbers",
+    "hands": "Camera",
+    "opening": "Turning on the camera…",
+    "refused": "The camera could not be opened. You can play by touching the bubbles.",
+    "private": "The picture never leaves your device",
+    "colour": {
+      "red": "Red",
+      "yellow": "Yellow",
+      "blue": "Blue",
+      "green": "Green",
+      "orange": "Orange",
+      "purple": "Purple",
+      "pink": "Pink"
+    },
+    "blow": "Blow",
+    "blowHint": "Hold, or blow on the phone"
+  },
+  "tower": {
+    "blocks": "blocks",
+    "height": "The tower has {n} blocks",
+    "lives": "{n} hearts left",
+    "players": "How many players",
+    "one": "On my own",
+    "two": "Two, taking turns",
+    "child": "Child's turn",
+    "grown": "Grown-up's turn"
+  },
+  "cafe": {
+    "food": {
+      "fish": "fish",
+      "bone": "bones",
+      "carrot": "carrots",
+      "banana": "bananas",
+      "strawberry": "strawberries",
+      "corn": "corn",
+      "broccoli": "broccoli",
+      "apple": "apples"
+    }
+  },
+  "draw": {
+    "hint": "Draw here",
+    "draw": "Shall we draw: {thing}?",
+    "idea": "What shall we draw?",
+    "thinking": "Let me guess…",
+    "more": "Can you draw a little more?",
+    "undo": "Undo the last line",
+    "clear": "Clear everything",
+    "residents": "friends live on your island",
+    "done": "I'm done"
+  },
+  "run": {
+    "metres": "metres",
+    "lives": "{n} hearts left"
+  },
+  "brush": {
+    "ready": "Get your brush ready",
+    "pause": "Pause",
+    "resume": "Go on",
+    "clean": "Sparkling clean!",
+    "am": "Morning",
+    "pm": "Evening",
+    "finish": "Done",
+    "zone": {
+      "brushTopFront": "Top front teeth",
+      "brushTopLeft": "Top left side",
+      "brushTopRight": "Top right side",
+      "brushBottomFront": "Bottom front teeth",
+      "brushBottomLeft": "Bottom left side",
+      "brushBottomRight": "Bottom right side",
+      "brushTongue": "Tongue"
+    }
+  }
 }

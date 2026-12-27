@@ -1,16 +1,99 @@
 {
-  "tagline": "ben daha doğmadım ama doğacağım ✨",
-  "hero_title": "Merhaba, ben {name}! {date}’te dünyaya geleceğim 🍼",
-  "hero_body": "Bana minik bir hediye almak ister misin? Pati kardeşlerimi de unutmayalım, HAYTAP'a destek olalım 💛",
-  "btn_gift": "Bana hediye al",
-  "btn_haytap": "HAYTAP’a bağış",
-  "iban_title": "Banka transferi (havale/EFT)",
-  "iban_holder": "Hesap sahibi",
-  "copy": "Kopyala",
-  "copied": "IBAN kopyalandı",
-  "amount_label": "Tutar (₺)",
-  "pay_with_card": "Kartla Öde",
-  "legal": "Yasal Not",
-  "lang_tr": "Türkçe",
-  "lang_en": "English"
+  "meta": {
+    "name": "Umay'ın Dünyası",
+    "title": "Umay'ın Dünyası: ailece oynanan 3D oyunlar",
+    "description": "Umay 1 yaşında ve oyuncak dünyasını sizinle paylaşıyor: çocuğunuzla birlikte oynayacağınız, reklamsız ve Türkçe seslendirmeli 8 oyun, uyku masalları ve bir sürü sürpriz."
+  },
+  "play": {
+    "start": "Oyna",
+    "again": "Bir daha",
+    "together": "Birlikte oynayın",
+    "allGames": "Bütün oyunlar",
+    "leave": "Çıkmak için basılı tut",
+    "soundOn": "Sesi aç",
+    "soundOff": "Sesi kapat",
+    "bravo": "Bravo!",
+    "record": "Yeni rekor!",
+    "best": "Bu cihazdaki rekor: {best}"
+  },
+  "band": {
+    "bow": "Konseri bitir",
+    "keys": "Renkli tuşlar"
+  },
+  "bubbles": {
+    "mode": "Oyun türü",
+    "free": "Serbest",
+    "colours": "Renkler",
+    "numbers": "Sayılar",
+    "hands": "Kamera",
+    "opening": "Kamera açılıyor…",
+    "refused": "Kamera açılamadı. Köpüklere dokunarak oynayabilirsiniz.",
+    "private": "Görüntü cihazınızdan çıkmaz",
+    "colour": {
+      "red": "Kırmızı",
+      "yellow": "Sarı",
+      "blue": "Mavi",
+      "green": "Yeşil",
+      "orange": "Turuncu",
+      "purple": "Mor",
+      "pink": "Pembe"
+    },
+    "blow": "Üfle",
+    "blowHint": "Basılı tut ya da telefona üfle"
+  },
+  "tower": {
+    "blocks": "blok",
+    "height": "Kule {n} blok",
+    "lives": "{n} kalp kaldı",
+    "players": "Kaç kişi",
+    "one": "Tek başıma",
+    "two": "Sırayla iki kişi",
+    "child": "Sıra çocukta",
+    "grown": "Sıra büyükte"
+  },
+  "cafe": {
+    "food": {
+      "fish": "balık",
+      "bone": "kemik",
+      "carrot": "havuç",
+      "banana": "muz",
+      "strawberry": "çilek",
+      "corn": "mısır",
+      "broccoli": "brokoli",
+      "apple": "elma"
+    }
+  },
+  "draw": {
+    "hint": "Buraya çiz",
+    "draw": "{thing} çizelim mi?",
+    "idea": "Ne çizelim?",
+    "thinking": "Tahmin ediyorum…",
+    "more": "Biraz daha çizer misin?",
+    "undo": "Son çizgiyi geri al",
+    "clear": "Hepsini sil",
+    "residents": "arkadaş adanda yaşıyor",
+    "done": "Bitirdim"
+  },
+  "run": {
+    "metres": "metre koştun",
+    "lives": "{n} kalp kaldı"
+  },
+  "brush": {
+    "ready": "Fırçanı hazırla",
+    "pause": "Durdur",
+    "resume": "Devam et",
+    "clean": "Pırıl pırıl!",
+    "am": "Sabah",
+    "pm": "Akşam",
+    "finish": "Tamam",
+    "zone": {
+      "brushTopFront": "Üst ön dişler",
+      "brushTopLeft": "Üst sol taraf",
+      "brushTopRight": "Üst sağ taraf",
+      "brushBottomFront": "Alt ön dişler",
+      "brushBottomLeft": "Alt sol taraf",
+      "brushBottomRight": "Alt sağ taraf",
+      "brushTongue": "Dil"
+    }
+  }
 }
