@@ -3,6 +3,7 @@
 import { useFrame, type ThreeElements } from "@react-three/fiber";
 import { useMemo, useRef, type RefObject } from "react";
 import * as THREE from "three";
+import { TEETH } from "@/lib/umay";
 import { damp } from "./math";
 import { capsule, G, Parts, ring, type Part } from "./parts";
 import { C } from "./palette";
@@ -21,9 +22,11 @@ export interface UmayControls {
 }
 export const umayControls = (pose: Pose = "idle"): UmayControls => ({ pose, speed: 1, look: { x: 0, y: 0 }, happy: 0 });
 
+const TOOTH_X = [-0.0115, 0.0115, -0.0325, 0.0325];
+
 /**
  * Umay as a toy, one unit tall: the red knitted hat with its huge gingham bow, the lace collar, jeans
- * and mustard boots of the family's favourite picture, big blue eyes, and exactly four teeth.
+ * and mustard boots of the family's favourite picture, big blue eyes, and exactly the teeth she has (`TEETH`).
  */
 function useParts() {
   return useMemo(() => {
@@ -118,11 +121,10 @@ function useParts() {
     const smile: Part[] = [
       { geo: G.dome, mat: mouth, turn: [Math.PI, 0, 0], size: [0.052, 0.05, 0.02] },
       { geo: G.ball, mat: toy("#ff8b93"), at: [0, -0.036, 0.008], size: [0.026, 0.012, 0.01] },
-      // The four teeth the whole family counts.
-      ...[-0.0115, 0.0115].flatMap((x): Part[] => [
-        { geo: G.bead, mat: white, at: [x, -0.005, 0.016], size: [0.0105, 0.0095, 0.006] },
-        { geo: G.bead, mat: white, at: [x * 0.9, -0.041, 0.012], size: [0.0085, 0.0065, 0.006] },
-      ]),
+      // The teeth the whole family counts, in the order they come: the two in the middle, then their neighbours.
+      // The lower row follows the round lip.
+      ...TOOTH_X.slice(0, TEETH.top).map((x): Part => ({ geo: G.bead, mat: white, at: [x, -0.005, 0.016], size: [0.0105, 0.0095, 0.006] })),
+      ...TOOTH_X.slice(0, TEETH.bottom).map((x): Part => ({ geo: G.bead, mat: white, at: [x * 0.9, -0.042 + 8 * x * x, 0.012], size: [0.0085, 0.0065, 0.006] })),
     ];
     return { torso, arm, leg, head, bowParts, eye, smile };
   }, []);

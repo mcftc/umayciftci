@@ -115,7 +115,7 @@
   },
   "home": {
     "title": "Good morning, I'm Umay!",
-    "intro": "I'm 1, I have four teeth and I can walk. This is my toy world: you may touch everything.",
+    "intro": "I'm 1, I have {teeth} teeth and I can walk. This is my toy world: you may touch everything.",
     "play": "Games",
     "read": "Story",
     "hint": "Stir the balls, then scroll",

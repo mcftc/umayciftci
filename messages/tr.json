@@ -115,7 +115,7 @@
   },
   "home": {
     "title": "Günaydın, ben Umay!",
-    "intro": "1 yaşındayım, dört dişim var ve yürüyorum. Burası benim oyuncak dünyam: her şeye dokunabilirsin.",
+    "intro": "1 yaşındayım, {teeth} dişim var ve yürüyorum. Burası benim oyuncak dünyam: her şeye dokunabilirsin.",
     "play": "Oyunlar",
     "read": "Masal",
     "hint": "Topları karıştır, sonra kaydır",

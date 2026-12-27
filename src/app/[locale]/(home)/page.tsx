@@ -13,7 +13,7 @@ import { Link } from "@/i18n/navigation";
 import type { Locale } from "@/i18n/routing";
 import { cn } from "@/lib/cn";
 import { alternates } from "@/lib/seo";
-import { blockUrl, MILESTONES, PHOTOS } from "@/lib/umay";
+import { blockUrl, MILESTONES, PHOTOS, TEETH_COUNT } from "@/lib/umay";
 
 type Props = { params: Promise<{ locale: string }> };
 
@@ -39,7 +39,7 @@ export default async function Home({ params }: Props) {
           <div className="mx-auto w-full max-w-6xl">
             <h1 className="text-[clamp(2.9rem,12.5vw,6.2rem)] text-ink [text-shadow:0_2px_0_rgba(255,255,255,.55)] landscape:text-[clamp(2.6rem,7.6vw,6.4rem)]">{t("title")}</h1>
             <div className="mt-3 flex flex-col gap-x-10 gap-y-5 landscape:flex-row landscape:items-center">
-              <p className="max-w-[34ch] text-lg leading-snug sm:text-xl">{t("intro")}</p>
+              <p className="max-w-[34ch] text-lg leading-snug sm:text-xl">{t("intro", { teeth: TEETH_COUNT })}</p>
               <div className="flex flex-wrap gap-3">
                 <Link href="/games" className="btn-toy pointer-events-auto px-6 py-4 text-xl sm:px-7 sm:py-4.5 sm:text-2xl" style={{ "--c": "#d92d33" } as React.CSSProperties}>
                   <Gamepad2 className="size-7" /> {t("play")}

@@ -32,19 +32,23 @@ export function ageAt(now: Date): Age {
   return { years, months, days, totalDays: Math.floor((now.getTime() - BIRTH.getTime()) / 86_400_000) };
 }
 
+/** Her teeth today. A new one? Change it here: the texts and the 3D Umay's smile both follow. */
+export const TEETH = { top: 3, bottom: 2 };
+export const TEETH_COUNT = TEETH.top + TEETH.bottom;
+
 export const MILESTONES: { title: Both; note: Both; colour: string }[] = [
   { title: { tr: "İlk nefes", en: "First breath" }, note: { tr: "2 Eylül 2025, 02.00. Üç gün erken geldim, merak ettim.", en: "2 September 2025, 02:00. Three days early; I was curious." }, colour: "#e5383b" },
   { title: { tr: "İlk gülümseme", en: "First smile" }, note: { tr: "O günden beri kimse eskisi gibi değil.", en: "Nobody has been the same since." }, colour: "#ff8a3d" },
   { title: { tr: "İlk ek gıda", en: "First solid food" }, note: { tr: "Muz. Yarısı yüzümde kaldı.", en: "Banana. Half of it stayed on my face." }, colour: "#ffc93c" },
   { title: { tr: "Desteksiz oturma", en: "Sitting on my own" }, note: { tr: "Dünya bu açıdan daha ilginç.", en: "The world is more interesting from up here." }, colour: "#4fb35a" },
-  { title: { tr: "Dört diş", en: "Four teeth" }, note: { tr: "İki üstte, iki altta. Her şeyi onlarla deniyorum.", en: "Two up, two down. I test everything with them." }, colour: "#3a86ff" },
+  { title: { tr: `${TEETH_COUNT} diş`, en: `${TEETH_COUNT} teeth` }, note: { tr: "Her şeyi onlarla deniyorum.", en: "I test everything with them." }, colour: "#3a86ff" },
   { title: { tr: "Yürüyorum!", en: "Walking!" }, note: { tr: "Desteksiz. Şimdi sıra çekmecelerde.", en: "All by myself. Next: the drawers." }, colour: "#8f6fe0" },
 ];
 
 export const DOING: Both[] = [
   { tr: "Çekmeceleri tek tek boşaltıyor", en: "Emptying the drawers one by one" },
   { tr: "Koridorda hız denemesi yapıyor", en: "Testing her top speed in the hallway" },
-  { tr: "Dört dişiyle her şeyi deniyor", en: "Trying everything with all four teeth" },
+  { tr: `${TEETH_COUNT} dişiyle her şeyi deniyor`, en: `Trying everything with all ${TEETH_COUNT} teeth` },
   { tr: "Ayıcığına bir şeyler anlatıyor", en: "Telling her teddy a long story" },
   { tr: "Sebepsiz yere gülüyor", en: "Laughing for no reason at all" },
   { tr: "Evde devriye geziyor", en: "On patrol round the house" },
