@@ -200,7 +200,7 @@ export default function Run() {
           <fog attach="fog" args={[land.sky[1], 34, 66]} />
           <Camera world={world} />
           <Ground world={world} land={land} />
-          <Sun position={[-9, 14, -30]} scale={1.7} />
+          <Sun position={[-9, 10.5, -30]} scale={1.6} />
           <Cloud seed={3} position={[8, 13.5, -29]} scale={1.4} />
           <Cloud seed={8} position={[-1, 15.5, -31]} scale={1.3} />
           <Track world={world} land={land} friends={friends} meet={meet} reached={reached} />

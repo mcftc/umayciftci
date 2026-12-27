@@ -95,5 +95,151 @@
       "brushBottomRight": "Alt sağ taraf",
       "brushTongue": "Dil"
     }
+  },
+  "nav": {
+    "label": "Ana menü",
+    "name": "Umay'ın Dünyası",
+    "games": "Oyunlar",
+    "story": "Masal",
+    "parents": "Ebeveynlere",
+    "switch": "Switch to English"
+  },
+  "footer": {
+    "label": "Alt menü",
+    "games": "Oyunlar",
+    "story": "Masal",
+    "parents": "Ebeveynlere",
+    "paw-friends": "Pati dostlar",
+    "gift": "Hediye",
+    "line": "Umay Çiftçi için, babasının klavyesinden. 2 Eylül 2025'ten beri büyüyor."
+  },
+  "home": {
+    "title": "Günaydın, ben Umay!",
+    "intro": "1 yaşındayım, dört dişim var ve yürüyorum. Burası benim oyuncak dünyam: her şeye dokunabilirsin.",
+    "play": "Oyunlar",
+    "read": "Masal",
+    "hint": "Topları karıştır, sonra kaydır",
+    "found": "{n} / {all} sürpriz",
+    "allFound": "Bütün sürprizleri buldun!",
+    "clock": "Umay'ın yaşı",
+    "unit": {
+      "year": "yıl",
+      "month": "ay",
+      "day": "gün",
+      "hour": "saat",
+      "minute": "dakika",
+      "second": "saniye"
+    },
+    "games": {
+      "title": "Oyun vakti",
+      "text": "Çocuğunuzla yan yana oynayacağınız sekiz oyun. Reklam yok, kaybetmek yok, okuma bilmek gerekmiyor: her şeyi sesli anlatıyoruz."
+    },
+    "grow": {
+      "title": "Büyüyorum",
+      "now": "Umay şu an:"
+    },
+    "album": {
+      "title": "Albümüm",
+      "text": "Küplere dokununca dönüyorlar. Buradakilere dokununca büyüyorlar.",
+      "back": "Önceki fotoğraf",
+      "next": "Sonraki fotoğraf",
+      "close": "Albümü kapat"
+    },
+    "friends": {
+      "title": "Dostlarım acıktı",
+      "text": "Ben tokum, sıra sokaktaki kedilerde ve köpeklerde. Kapınızın önüne bir kap su koyar mısınız?",
+      "help": "Nasıl yardım ederim?",
+      "gift": "Umay'a hediye gönder"
+    },
+    "night": {
+      "title": "İyi geceler",
+      "text": "Dişler fırçalandı, ayıcık yerinde. Şimdi çocuğunuzun kahramanı olduğu bir masal okuyalım.",
+      "story": "Masal oku",
+      "brush": "Önce dişler"
+    }
+  },
+  "games": {
+    "title": "Oyunlar",
+    "text": "Hepsi telefonda, tablette ve bilgisayarda çalışır; indirmek, üye olmak ya da ödemek gerekmez. Çocuğunuzun yanına oturun, ekranı paylaşın.",
+    "age": "{age} yaş ve üstü",
+    "shelf": {
+      "little": "En minikler için, 1 yaş ve üstü",
+      "bigger": "Biraz büyükler ve bütün aile, 3 yaş ve üstü"
+    }
+  },
+  "parents": {
+    "title": "Ebeveynlere",
+    "text": "Bu siteyi Umay için yaptık, sonra başka çocuklar da oynasın istedik. Bilmeniz gerekenler kısaca burada.",
+    "together": {
+      "title": "Birlikte oynayın",
+      "lines": [
+        "Oyunların hepsi iki kişilik düşünüldü: biri dokunur, öbürü sorar. Her oyunun başında size küçük bir öneri var.",
+        "Çıkmak için ev düğmesine basılı tutmak gerekir; minik parmaklar oyundan kendiliğinden çıkmaz.",
+        "Yanlış cevap yoktur. Yanlış renge basan çocuk o rengin adını duyar ve devam eder."
+      ]
+    },
+    "screen": {
+      "title": "Ekran süresi",
+      "lines": [
+        "İki yaşından küçükler en iyi gerçek dünyaya dokunarak öğrenir. O yaşta bu oyunları tek başına bırakmak için değil, kucağınızda birkaç dakika birlikte gülmek için açın.",
+        "Amerikan Pediatri Akademisi artık yalnızca süreye değil, neyin nasıl izlendiğine bakmayı ve çocukla birlikte oynamayı öneriyor. Uykudan önceki son bir saati ekransız geçirmek de önerileri arasında; masalı isterseniz ekrana bakmadan, siz okuyun."
+      ],
+      "source": "Kaynak: Amerikan Pediatri Akademisi, healthychildren.org (İngilizce)"
+    },
+    "private": {
+      "title": "Gizlilik",
+      "lines": [
+        "Reklam yok, üyelik yok. Çocuğunuzun adını, resmini ya da sesini toplamıyoruz.",
+        "Köpük Şöleni kamerayı ve mikrofonu yalnızca siz açarsanız kullanır. Görüntü ve ses cihazınızda işlenir, hiçbir yere gönderilmez ve kaydedilmez.",
+        "Rekorlar, diş fırçalama yıldızları ve çizim adası yalnızca bu cihazda saklanır. Kaç kişinin geldiğini, kimseyi tanımadan sayıyoruz."
+      ]
+    },
+    "ai": {
+      "title": "Yapay zeka nerede?",
+      "lines": [
+        "Çiz Canlansın'da çizimi tanıyan ve Köpük Şöleni'nde elleri gören modeller telefonunuzun içinde çalışır.",
+        "Masal sayfası sizin içindir: seçimlerinizle bir masal yazdırır. Çocuğunuzun adı modele gitmez, masala cihazınızda eklenir. Okumadan önce bir göz atın; yapay zeka bazen tuhaf cümle kurar.",
+        "Oyunlardaki anlatıcının sesi yapay zekayla üretildi ve önceden kaydedildi."
+      ]
+    }
+  },
+  "paws": {
+    "title": "Pati dostlarım",
+    "text": "Sokaktaki kediler ve köpekler benim de arkadaşım. HAYTAP, Hayvan Hakları Federasyonu, onlara mama, tedavi ve yuva buluyor.",
+    "today": [
+      "Bugün: kapının önüne bir kap temiz su koyun.",
+      "Bu hafta: mahalledeki bir dostun karnını doyurun.",
+      "İsterseniz: HAYTAP'a bağış yapın. Azı çoğu yok."
+    ],
+    "donate": "HAYTAP'a bağış yap",
+    "note": "HAYTAP'ın kendi bağış sayfası açılır. Bağış doğrudan onlara gider."
+  },
+  "gift": {
+    "title": "Umay'a hediye",
+    "text": "Kumbaram var! Belki ilk bisikletim olur, belki bir çekmece dolusu oyuncak. Teşekkür ederim.",
+    "holder": "Hesap sahibi",
+    "bank": "Banka",
+    "copy": "Kopyala",
+    "copied": "Kopyalandı",
+    "instead": "Hediye yerine bir iyilik mi yapmak istersiniz?",
+    "paws": "Pati dostlara destek olun."
+  },
+  "story": {
+    "title": "Uyku masalı",
+    "text": "Kahramanı çocuğunuz olan, daha önce hiç yazılmamış bir masal. Seçin, yazılsın; siz okuyun ya da birlikte dinleyin.",
+    "name": "Kahramanın adı",
+    "nameNote": "Ad cihazınızda kalır, yapay zekaya gönderilmez.",
+    "defaultName": "Umay",
+    "pet": "Yol arkadaşı",
+    "place": "Nereye gidiyorlar?",
+    "lesson": "Masal neyi anlatsın?",
+    "write": "Masalı yaz",
+    "another": "Başka bir masal yaz",
+    "writing": "Yazılıyor…",
+    "wait": "Bir varmış, bir yokmuş… Masal hazırlanıyor.",
+    "empty": "Seçimlerinizi yapın, masal burada başlasın.",
+    "listen": "Sesli oku",
+    "stop": "Durdur",
+    "note": "Masalları açık kaynaklı bir yapay zeka modeli yazar. Çocuğunuza okumadan önce göz atmanız iyi olur."
   }
 }

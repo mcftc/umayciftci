@@ -95,5 +95,151 @@
       "brushBottomRight": "Bottom right side",
       "brushTongue": "Tongue"
     }
+  },
+  "nav": {
+    "label": "Main menu",
+    "name": "Umay's World",
+    "games": "Games",
+    "story": "Story",
+    "parents": "For parents",
+    "switch": "Türkçeye geç"
+  },
+  "footer": {
+    "label": "Footer menu",
+    "games": "Games",
+    "story": "Story",
+    "parents": "For parents",
+    "paw-friends": "Paw friends",
+    "gift": "Gift",
+    "line": "For Umay Çiftçi, from her dad's keyboard. Growing since 2 September 2025."
+  },
+  "home": {
+    "title": "Good morning, I'm Umay!",
+    "intro": "I'm 1, I have four teeth and I can walk. This is my toy world: you may touch everything.",
+    "play": "Games",
+    "read": "Story",
+    "hint": "Stir the balls, then scroll",
+    "found": "{n} / {all} surprises",
+    "allFound": "You found every surprise!",
+    "clock": "Umay's age",
+    "unit": {
+      "year": "years",
+      "month": "months",
+      "day": "days",
+      "hour": "hours",
+      "minute": "minutes",
+      "second": "seconds"
+    },
+    "games": {
+      "title": "Playtime",
+      "text": "Eight games to play side by side with your child. No ads, no losing, no reading needed: we say everything out loud."
+    },
+    "grow": {
+      "title": "I'm growing",
+      "now": "Right now Umay is:"
+    },
+    "album": {
+      "title": "My album",
+      "text": "Touch a block and it turns. Touch a picture here and it grows.",
+      "back": "Previous picture",
+      "next": "Next picture",
+      "close": "Close the album"
+    },
+    "friends": {
+      "title": "My friends are hungry",
+      "text": "I'm full; now it's the turn of the street cats and dogs. Will you put a bowl of water outside your door?",
+      "help": "How can I help?",
+      "gift": "Send Umay a gift"
+    },
+    "night": {
+      "title": "Good night",
+      "text": "Teeth are brushed, teddy is here. Now let's read a story in which your child is the hero.",
+      "story": "Read a story",
+      "brush": "Teeth first"
+    }
+  },
+  "games": {
+    "title": "Games",
+    "text": "They all work on phones, tablets and computers, with nothing to install, join or pay for. Sit down next to your child and share the screen.",
+    "age": "Age {age} and up",
+    "shelf": {
+      "little": "For the littlest, age 1 and up",
+      "bigger": "Bigger ones and the whole family, age 3 and up"
+    }
+  },
+  "parents": {
+    "title": "For parents",
+    "text": "We made this site for Umay, and then wanted other children to play too. Here is what you should know, in short.",
+    "together": {
+      "title": "Play together",
+      "lines": [
+        "Every game was made for two: one touches, the other asks. Each one starts with a small idea for you.",
+        "Leaving takes a press and hold on the house button, so little fingers do not leave by accident.",
+        "There are no wrong answers. A child who touches another colour hears that colour's name and plays on."
+      ]
+    },
+    "screen": {
+      "title": "Screen time",
+      "lines": [
+        "Children under two learn best by touching the real world. At that age, open these games to laugh together on your lap for a few minutes, not to leave a child alone with them.",
+        "The American Academy of Pediatrics now looks beyond hours, at what is watched and how, and advises playing along with your child. It also suggests an hour without screens before bed; you can read the story yourself, without showing the screen."
+      ],
+      "source": "Source: American Academy of Pediatrics, healthychildren.org"
+    },
+    "private": {
+      "title": "Privacy",
+      "lines": [
+        "No ads and no accounts. We do not collect your child's name, picture or voice.",
+        "Bubble Splash uses the camera and microphone only if you turn them on. Picture and sound are read on your device, sent nowhere and never saved.",
+        "Records, tooth-brushing stars and the drawing island are kept on this device only. We count visits without knowing who anybody is."
+      ]
+    },
+    "ai": {
+      "title": "Where is the AI?",
+      "lines": [
+        "The models that recognise drawings in Draw Alive and see hands in Bubble Splash run inside your phone.",
+        "The story page is for you: it writes a story from your choices. Your child's name is not sent to the model; it is added on your device. Have a look before reading aloud; AI sometimes writes an odd sentence.",
+        "The narrator's voice in the games was made with AI and recorded in advance."
+      ]
+    }
+  },
+  "paws": {
+    "title": "My paw friends",
+    "text": "The cats and dogs of the street are my friends too. HAYTAP, Turkey's Animal Rights Federation, finds them food, treatment and a home.",
+    "today": [
+      "Today: put a bowl of clean water outside your door.",
+      "This week: feed a friend in your neighbourhood.",
+      "If you like: donate to HAYTAP. Every bit counts."
+    ],
+    "donate": "Donate to HAYTAP",
+    "note": "This opens HAYTAP's own donation page. Your donation goes straight to them."
+  },
+  "gift": {
+    "title": "A gift for Umay",
+    "text": "I have a piggy bank! Maybe it becomes my first bicycle, maybe a drawer full of toys. Thank you.",
+    "holder": "Account holder",
+    "bank": "Bank",
+    "copy": "Copy",
+    "copied": "Copied",
+    "instead": "Would you rather do a good deed?",
+    "paws": "Support my paw friends."
+  },
+  "story": {
+    "title": "Bedtime story",
+    "text": "A story nobody has written before, with your child as the hero. Choose, and it is written; read it yourself or listen together.",
+    "name": "The hero's name",
+    "nameNote": "The name stays on your device and is not sent to the AI.",
+    "defaultName": "Umay",
+    "pet": "Companion",
+    "place": "Where do they go?",
+    "lesson": "What is the story about?",
+    "write": "Write the story",
+    "another": "Write another story",
+    "writing": "Writing…",
+    "wait": "Once upon a time… Your story is on its way.",
+    "empty": "Make your choices and the story begins here.",
+    "listen": "Read aloud",
+    "stop": "Stop",
+    "note": "The stories are written by an open-source AI model. It is good to have a look before you read them to your child."
   }
 }

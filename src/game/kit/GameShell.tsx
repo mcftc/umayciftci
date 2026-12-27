@@ -101,11 +101,11 @@ export function GameShell({ id, locale }: { id: GameId; locale: Locale }) {
           <div className="absolute inset-0 grid touch-pan-y place-items-center overflow-y-auto p-4" style={{ background: game.colour }}>
             <div className="card-paper w-full max-w-2xl overflow-hidden">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={`/covers/${id}.webp`} alt="" width={1280} height={720} className="aspect-video w-full object-cover" />
+              <img src={`/covers/${id}.webp`} alt="" width={1280} height={720} className="aspect-video max-h-[40svh] w-full object-cover" />
               <div className="p-5 text-center sm:p-8">
                 <p className="font-display text-4xl font-extrabold text-ink sm:text-5xl">{game.name[locale]}</p>
                 <p className="mx-auto mt-2 max-w-[42ch] text-lg leading-snug text-ink/80">{game.pitch[locale]}</p>
-                <BigButton colour={game.colour} onClick={start} className="mt-5 px-10 py-4 text-3xl" autoFocus>
+                <BigButton colour={game.colour} onClick={start} className="mt-5 px-10 py-4 text-3xl">
                   <Play className="size-8 fill-current" /> {t("start")}
                 </BigButton>
                 <p className="mx-auto mt-6 flex max-w-[50ch] items-start gap-3 rounded-2xl bg-sky/30 p-4 text-left leading-snug">
@@ -133,14 +133,14 @@ export function GameShell({ id, locale }: { id: GameId; locale: Locale }) {
                   <span className="mt-1 block text-base text-ink/70">{t("best", { best })}</span>
                 </p>
               )}
-              <BigButton colour={game.colour} onClick={start} className="mt-6 px-8 py-4 text-2xl" autoFocus>
+              <BigButton colour={game.colour} onClick={start} className="mt-6 px-8 py-4 text-2xl">
                 <RotateCcw className="size-7" /> {t("again")}
               </BigButton>
               <div className="mt-6 grid grid-cols-3 gap-2">
                 {others.map((g) => (
                   <a key={g.id} href={`/${locale}/${locale === "tr" ? "oyunlar" : "games"}/${g.slug[locale]}`} className="block text-sm font-bold leading-tight">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={`/covers/${g.id}.webp`} alt="" className="mb-1 aspect-video w-full rounded-xl object-cover" />
+                    <img src={`/covers/${g.id}-s.webp`} alt="" className="mb-1 aspect-video w-full rounded-xl object-cover" />
                     {g.name[locale]}
                   </a>
                 ))}

@@ -8,7 +8,7 @@ export default [
   {
     // A game loop writes to three.js objects and refs every frame; the compiler rules that treat them
     // as immutable React values do not apply there.
-    files: ["src/game/**"],
-    rules: { "react-hooks/immutability": "off", "react-hooks/refs": "off", "react-hooks/purity": "off" },
+    files: ["src/game/**", "src/components/world/**"],
+    rules: { "react-hooks/immutability": "off", "react-hooks/refs": "off", "react-hooks/purity": "off", "react-hooks/globals": "off" },
   },
 ];
