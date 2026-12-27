@@ -25,7 +25,7 @@ const VOICES = {
 const GAP = 0.18;
 const PARALLEL = 3;
 /** Lines read in one request, with silences to cut at: the allowance counts requests, not words. */
-const BATCH = 8;
+const BATCH = Number(process.env.BATCH ?? 8);
 const PAUSE = " These are separate lines: leave two full seconds of silence between them.";
 /** The key's tier allows ten recordings a minute. */
 const PACE_MS = 6300;

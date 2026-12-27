@@ -133,7 +133,7 @@ export const LINES = {
   brushBottomLeft: { tr: "Alt sol taraf!", en: "Bottom left side!" },
   brushBottomRight: { tr: "Alt sağ taraf!", en: "Bottom right side!" },
   brushTongue: { tr: "Dilini de unutma!", en: "Don't forget your tongue!" },
-  brushHalf: { tr: "Yarısı bitti! Çok iyi gidiyorsun.", en: "Halfway there! You're doing great." },
+  brushHalf: { tr: "Bir dakika doldu! Çok iyi gidiyorsun.", en: "Halfway there! You're doing great." },
   brushDone: { tr: "Pırıl pırıl oldu! Şimdi çalkala ve tükür.", en: "Sparkling clean! Now rinse and spit." },
   // drawings that came alive: "a cat!"
   it_cat: { tr: "Kedi!", en: "Cat!" },

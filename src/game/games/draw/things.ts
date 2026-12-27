@@ -63,7 +63,7 @@ export const THINGS: Record<string, Thing> = {
   guitar: { name: { tr: "Gitar", en: "Guitar" }, model: "guitar", kind: "land", size: 0.9 },
   chair: { name: { tr: "Sandalye", en: "Chair" }, model: "chair", kind: "land", size: 0.7 },
   bed: { name: { tr: "Yatak", en: "Bed" }, model: "bedSingle", kind: "big", size: 1.1 },
-  "teddy-bear": { name: { tr: "Oyuncak ayı", en: "Teddy bear" }, model: "bear", kind: "land", size: 0.75 },
+  "teddy-bear": { name: { tr: "Oyuncak ayı", en: "Teddy bear" }, model: "teddy", kind: "land", size: 0.8 },
   duck: { name: { tr: "Ördek", en: "Duck" }, model: "duck", kind: "land", size: 0.75 },
 };
 

@@ -16,6 +16,7 @@ import { Plants, type PlantKind } from "../../kit/plants";
 import { Cloud, Shade, Sun } from "../../kit/scenery";
 import { useSession } from "../../kit/session";
 import { Light, Shot, Sky, Stage, useTall } from "../../kit/Stage";
+import { Teddy } from "../../kit/Teddy";
 import { toy } from "../../kit/toy";
 import { Umay, umayControls } from "../../kit/Umay";
 import { guess, loadGuesser, type Guess, type Stroke } from "./guess";
@@ -352,6 +353,7 @@ function Newcomer({ resident, index }: { resident: Resident; index: number }) {
 const HERE = [{ at: [0, 0, 0] as [number, number, number] }];
 function Shape({ thing, walking, seed }: { thing: Thing; walking: boolean; seed: number }) {
   if (thing.model === "sun") return <Sun scale={thing.size} />;
+  if (thing.model === "teddy") return <Teddy scale={thing.size} />;
   if (thing.model === "cloud") return <Cloud seed={seed} scale={thing.size} drift={0} />;
   if (thing.kind === "plant") return <group scale={thing.size}><Plants kind={thing.model as PlantKind} spots={HERE} /></group>;
   if (thing.kind === "pet") return <Pet name={thing.model} action={walking ? "walk" : "idle"} fit={0.78} />;

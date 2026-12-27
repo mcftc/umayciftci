@@ -14,6 +14,7 @@ import { Cloud, Floor, Hills } from "../../kit/scenery";
 import { useSession } from "../../kit/session";
 import { Light, Shot, Sky, Stage, useTall } from "../../kit/Stage";
 import { painted, toy } from "../../kit/toy";
+import { Teddy } from "../../kit/Teddy";
 import { wait } from "../../kit/tween";
 import { Umay, umayControls } from "../../kit/Umay";
 
@@ -33,10 +34,10 @@ const HOMES: Home[] = [
   { pet: "lion", where: "whereLion", wall: "#ffc79a", dots: "#ff8a3d", things: [{ name: "lampRoundFloor", fit: 0.85, at: [0.44, 0, -0.42] }, { name: "cake-birthday", fit: 0.3, at: [-0.42, 0, 0.08] }] },
   { pet: "elephant", where: "whereElephant", wall: "#d8ccff", dots: "#b49cf2", things: [{ name: "bookcaseOpenLow", fit: 0.62, at: [-0.2, 0, -0.5] }, { name: "watermelon", fit: 0.3, at: [0.44, 0, 0.08] }] },
   { pet: "dog", where: "whereDog", wall: "#bfe9e2", dots: "#6cc7ba", things: [{ name: "bedSingle", fit: 0.85, at: [0.1, 0, -0.35], turn: Math.PI / 2 }, { name: "bone", fit: 0.3, at: [-0.4, 0.04, 0.15], turn: 0.7 }] },
-  { pet: "panda", where: "wherePanda", wall: "#ffd6ec", dots: "#ffffff", things: [{ name: "bear", fit: 0.42, at: [-0.42, 0, -0.1], turn: 0.5 }, { name: "tableCoffee", fit: 0.5, at: [0.32, 0, -0.4] }] },
+  { pet: "panda", where: "wherePanda", wall: "#ffd6ec", dots: "#ffffff", things: [{ name: "teddy", fit: 0.42, at: [-0.42, 0, -0.1], turn: 0.5 }, { name: "tableCoffee", fit: 0.5, at: [0.32, 0, -0.4] }] },
   { pet: "giraffe", where: "whereGiraffe", wall: "#ffefbf", dots: "#e8b04a", things: [{ name: "televisionVintage", fit: 0.42, at: [0.4, 0, -0.4], turn: -0.4 }, { name: "apple", fit: 0.2, at: [-0.4, 0, 0.12] }] },
 ];
-preload(...HOMES.flatMap((h) => [h.pet, ...h.things.map((t) => t.name)]));
+preload(...HOMES.flatMap((h) => [h.pet, ...h.things.map((t) => t.name).filter((n) => n !== "teddy")]));
 
 const COLS = 3;
 const W = 1.72;
@@ -377,9 +378,9 @@ function Flat({ home, index, open, lit, action, asleep, onTouch }: { home: Home;
       <mesh geometry={panel} material={toy("#c98d55", { roughness: 0.8 })} position={[0, -0.62, -0.25]} rotation-x={-Math.PI / 2} />
       <pointLight ref={lamp} position={[0, 0.5, 0.15]} color="#ffdf9e" distance={1.9} decay={1.4} />
       <group position={[0, -0.61, -0.28]}>
-        {home.things.map((t) => (
-          <Model key={t.name} name={t.name} fit={t.fit} position={t.at} rotation={[0, t.turn ?? 0, 0]} />
-        ))}
+        {home.things.map((t) =>
+          t.name === "teddy" ? <Teddy key={t.name} scale={t.fit} position={t.at} rotation={[0, t.turn ?? 0, 0]} /> : <Model key={t.name} name={t.name} fit={t.fit} position={t.at} rotation={[0, t.turn ?? 0, 0]} />
+        )}
       </group>
       <group ref={who}>
         <Pet name={home.pet} action={asleep ? "static" : action} fit={0.82} rotation={[asleep ? 0.18 : 0, 0, 0]} />

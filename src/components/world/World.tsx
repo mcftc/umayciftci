@@ -14,6 +14,7 @@ import { Plants, type PlantKind, type Spot } from "@/game/kit/plants";
 import { Cloud, Shade, Sun } from "@/game/kit/scenery";
 import { Light, Stage, useTall } from "@/game/kit/Stage";
 import { painted, toy } from "@/game/kit/toy";
+import { Teddy } from "@/game/kit/Teddy";
 import { Umay, umayControls } from "@/game/kit/Umay";
 import { sayLine } from "@/game/kit/voice";
 import type { Locale } from "@/i18n/routing";
@@ -672,7 +673,7 @@ function NightScene() {
       <group rotation-y={0.35}>
         <Parts list={bed} />
         <Umay pose="sleep" position={[0, 0.86, -0.72]} scale={1.15} />
-        <Model name="bear" fit={0.72} position={[0.72, 1, -0.7]} rotation={[0, -0.3, 0]} />
+        <Teddy scale={0.8} position={[0.72, 0.9, -0.62]} rotation={[-0.15, -0.3, 0]} />
       </group>
       <group position={[-2.5, 0, -0.9]}>
         <Parts list={lamp} />
@@ -712,8 +713,8 @@ function Moon() {
 
 /* ── Umay walks along ─────────────────────────────────────────────────── */
 
-const WIDE_SPOTS: [number, number][] = [[5.1, 1.9], [-4.7, 2.7], [-1.5, 0.35], [2.9, 1.5], [3.3, 1.5], [-1, 2.6]];
-const TALL_SPOTS: [number, number][] = [[0, 2.75], [0, 2.4], [-1.5, 0.35], [-0.2, 2.2], [0.1, 2.4], [0, 2.6]];
+const WIDE_SPOTS: [number, number][] = [[5.1, 1.9], [-4.7, 2.7], [-1.5, 0.35], [2.9, 1.5], [-0.2, 2.9], [-1, 2.6]];
+const TALL_SPOTS: [number, number][] = [[0, 2.75], [0, 2.4], [-1.5, 0.35], [-0.2, 2.2], [-0.2, 2.9], [0, 2.6]];
 
 function Walker() {
   const tall = useTall();
